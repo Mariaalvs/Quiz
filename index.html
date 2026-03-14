@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html> 
+    <head>
+       <title>filme</title>
+       <meta name="description" content="Quiz de filme">
+    </head>
+    <body>
+        <header>
+            <h1>Quiz de filme</h1>
+            <p>Teste seu conhecimento em filmes e veja qual pontuação você consegue fazer!</p>
+        </header>
+        <main>
+            <!--introdução-->
+            <section>
+                <h2>Sobre esse quiz</h2>
+                <p><b>Este quiz</b> foi desenvolvido para testar seus cohecimentos em filmes, incluindo personagens famosos, histórias marcantes e curiosidades do cinema.</p>
+                <p>Você encontrará diferentes tipos de perguntas sobre atores, diretores e cenas famosas.</p>
+                <p>Desafie-se com este quis e descubra o quanto você realmente sabe sobre o mundo dos filmes!</p>
+                <!--Pergunta 1: Multipla escolha-->
+            </section>
+                <h2>Pergunta 1: Quem dirigiu o filme Titanic?</h2>
+                <form>
+                    <input type="radio" value="James Cameron" id="p1a" name="pergunta1"> 
+                    <label for="p1a">James Cameron</label><br>
+                    <input type="radio" value="Cristopher Nolan" id="p1b" name="pergunta1"> 
+                    <label for="p1a">Cristopher Nolan</label><br>
+                    <input type="radio" value="Steven Spielberg" id="p1c" name="pergunta1"> 
+                    <label for="p1a">Steven Spielberg</label><br>
+                    <input type="radio" value="Quentin Tarantino" id="p1d" name="pergunta1"> 
+                    <label for="p1a">Quentin Tarantino</label><br>
+                </form>
+            </section>
+            <!--Pergunta 2: Multipla escolha-->
+            <section>
+                <form>
+                <h2>Pergunta 2: Qual é o apelido da personagem principal no filme Kill Bill: Volume 1?</h2>
+                <input type="radio" value="A Noiva" id="p2a" name="pergunta2">
+                <label for="p2a">A Noiva</label><br>
+                <input type="radio" value="A Samurai" id="p2b" name="pergunta2">
+                <label for="p2a">A Samurai</label><br>
+                <input type="radio" value="A Assasina" id="p2c" name="pergunta2">
+                <label for="p2a">A Assasina</label><br>
+                <input type="radio" value="A Vingadora" id="p2d" name="pergunta2">
+                <label for="p2a">A Vingadora</label><br>
+                </form>
+            </section>
+            <!--Pergunta 3: Texto-->
+            <section>
+                <h2>Pergunta 3: No filme The Lion King o nome do protagonista é o ____?</h2>
+                <form>
+                <input type="text" id="p3" name="pergunta3" placeholder="Digite sua resposta:">
+                </form>
+            </section>
+            <!--Pergunta 4: Senha-->
+            <section>
+                <h2>Pergunta 4: Cite um exemplo de filme de terror.</h2>
+                <form>
+                    <input type="password" id="p4" name="pergunta4" placeholder="Digite sua resposta:">
+                </form>
+                 </section>
+                <!--Pergunta 5: Data-->
+                <section>
+                    <h2>Pergunta 5: Em que ano foi lançado o primeiro filme: Avatar?</h2>
+                    <form>
+                        <label for="p5">Em que ano foi lançado o primeiro filme Avatar?</label>
+                        <select name="p5" name="pergunta5">
+                            <option value="">Escolha um ano</option>
+                            <option value="">1999</option>
+                            <option value="">2001</option>
+                            <option value="">2005</option>
+                            <option value="">2009</option>
+                            <option value="">2012</option>
+                            <option value="">2020</option>
+                        </select>
+                    </form>
+                </section>
+                <!--Pergunta 6: Seleçâo Multipla-->
+                <section>
+                    <h2>Qual desses filmes é considerado de terror?</h2>
+                    <form>
+                        <input type="checkbox" id="p6a" name="pergunta6" value="Toy Story">
+                        <label for="p6a">Toy Story</label><br>
+                        <input type="checkbox" id="p6a" name="pergunta6" value="The Conjuring">
+                        <label for="p6a">The Conjuring</label><br>
+                        <input type="checkbox" id="p6a" name="pergunta6" value="Hereditary">
+                        <label for="p6a">Hereditary</label><br>
+                        <input type="checkbox" id="p6a" name="pergunta6" value="The Hangover">
+                        <label for="p6a">The Hangover</label>
+                    </form>
+                </section>
+                <!--Pergunta 7: Upload de arquivo-->
+                <section>
+                    <h2>Pergunta 7: Faça o upload de um arquivo contendo uma imagem do seu filme favorito.</h2>
+                    <form>
+                    <input type="file" id="p7" name="pergunta7">
+                    </form>
+                </section>
+                <!--Pergunta 8: Menu Suspenso-->
+                <section>
+                    <h2>Pergunta 8: Selecione o seu gênero favorito de filme.</h2>
+                    <form>
+                        <select name="pertgunta8" id="p8">
+                            <option value="Terror">Terror</option>
+                            <option value="Drama">Drama</option>
+                            <option value="Ação">Ação</option>
+                            <option value="Comédia">Comédia</option>
+                            <option value="Animação">Animação</option>
+                            <option value="Ficção Cientifica">Ficção Cientifica</option>
+                        </select>
+                    </form>
+                </section>
+                <!--Pergunta 9: Imagem-->
+                <Section>
+                    <h2>Perguta 9: De qual filme é essa cena?</h2>
+                    <form>
+                        <figure>
+                        <img src="coraline.jpg"" alt="Imagem da animação">
+                        <figcaption>Figura 1: Filme Infantil/Terror</figcaption>
+                        <input type="text" id="p9" name="pergunta9" placeholder="Digite sua resposta...">
+                        </figure>
+                    </form>
+                </Section>
+                <!--Tabela de Pontuação-->
+                <section>
+                    <h2>Tabela de Pontuação--</h2>
+                    <table border="1">
+                    <thead>
+                        <th>Pontuação</th>
+                        <th>Avaliaçâo</th>
+                        <th></th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>0-2</td>
+                            <td>Não desista! Cada tentativa é uma oportunidade de você aprender</td>
+                        </tr>
+                        <tr>
+                            <td>3-4</td>
+                            <td>Você ainda precisa melhorar</td>
+                        </tr>
+                        <tr>
+                            <td>5-7</td>
+                            <td>Bom! Seu conhecimento em filmes está satisfatório</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Perfeito! Você está bem informado sobre filmes</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Boa sorte na próxima!</td>
+                        </tr>
+                    </tfoot>
+                    </table>
+                </section>
+                <section>
+                    <h2>Verifique suas respostas</h2>
+                    <details>
+                        <summary>Clque aqui para ver as resposta do quiz</summary>
+                        <li>James Cameron</li>
+                        <li>A Noiva</li>
+                        <li>Simba</li>
+                        <li>The Conjuring</li>
+                        <li>2009</li>
+                        <li>The Conjuring e Hereditary</li>
+                        <li>Resposta Pesssoal</li>
+                        <li>Resposta Pesssoal</li>
+                        <li>Coraline e o Mundo Secreto</li>
+                    </ol>
+                        </details>
+                    <ol>
+                </section>
+                <!--Formulário de feedback-->
+                <section>
+                <h2>Nos dê o seu feedback--</h2>
+                <form> 
+                    <fieldset>
+                        <legend>Informaçoês de contato</legend>
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name"><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"><br>
+                    <label for="Comments">Comentários:</label><br>
+                    <textarea id="Comments" name="comments" rows="4" cols="50" placeholder="Deixe seus comentários aqui"></textarea><br>
+                    <button onclick="alert('FEEDBACK ENVIADO')">Envie o feedback</button>
+                     </fieldset>
+                    </form>
+                    </section>
+            <footer>
+                <p>&copy Quiz de Filme. Todos os direitos reservados</p>
+                <p>Para conhecer mais sobre mim <a href="sobremim.html" target="_blank">clque aqui</></p>
+            </footer>
+            </main>
+        </body>
+    </html>
